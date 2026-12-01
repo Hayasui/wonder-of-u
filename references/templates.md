@@ -79,7 +79,7 @@ Constraints:
 | Job 1 | 解上一轮判不了的残留 | 一行一条：标准名、码、把握度、来源链接、一句说明 |
 | Job 2 | 审自己写给它的工作译文 | 一行一条：准确／部分准确／不准确、订正、会不会带偏 |
 | Job 3 | 对高频项做批量规范化 | 一行一条：标准名、类型、码、把握度、来源、备注 |
-| Job 4 | 查外部规范与通行做法 | 分小节短答，限字数，自己的建议要标 `SUGGESTION` |
+| Job 4 | 查外部规范与通行做法 | 分小节短答，一句一事，自己的建议要标 `SUGGESTION` |
 
 **Job 2 的特殊价值**：它审的是自己写出去的译文。译文是唯一的错误通道，
 不专门审一次，错了也不知道。
@@ -100,9 +100,13 @@ Constraints:
 | 标建议 | `Mark any recommendation of your own with the word SUGGESTION, so it is not mistaken for a finding.` |
 | 不许自造码 | `Do not add a sixteenth code. UNASSIGNED is a flag, not a category.` |
 | 不许悄悄漏 | `If you cannot carry out some part of the task, say so in the receipt. Do not drop it silently.` |
-| 要字数上限 | `Keep the whole job under [N] words. Do not write an essay.` |
+| 要答得精确 | `Be precise, simple and direct. Length follows content; there is no word limit.` |
 
 这些句子回到中文，就是本技能第三节第八条与第四节要核的那几项。
+
+**不压字数，压质量。** 压一个总数，模型先保结构，砍掉的是证据。2026-11-07 有一件四问的咨询件带了 1,400 字上限，取回后表格答得紧、演示与追溯没展开，就是这个毛病。改法是把要求写成「精确、简单、直接」，让它按内容决定篇幅。固定的表头、每段要答什么、每个单元格只放一个判断，这些约束已经足够；再叠字数就是两把尺子量同一段东西。
+
+咨询件这样写：每部分说清要答什么、按什么形状答，末尾补一句 `Be precise, simple and direct. There is no word limit; length follows content.` 每个单元格只放一个判断。这样它按内容定篇幅，凑长度与删证据两种毛病都能避开。
 
 ## 丁、已验证的实例
 
